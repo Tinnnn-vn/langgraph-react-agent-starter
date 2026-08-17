@@ -224,21 +224,3 @@ __pycache__/
 
 If an API key is accidentally uploaded, remove it from the repository and replace the key immediately.
 
-## Future Improvements
-
-Possible improvements for this project include:
-
-- Support subtraction, multiplication, and division
-- Add conversation memory
-- Add a weather tool
-- Add a web search tool
-- Handle API and network errors
-- Create a graphical user interface
-- Save conversations to a file or database
-- Add unit tests
-
-## License
-
-This project can be used for learning and educational purposes.
-
-You may add an MIT License if you want other people to freely use, modify, and share the project.
